@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/headline_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manchete"
+        android:textColor="#1A237E"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/headline_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/headline_title"
+        android:layout_marginTop="4dp"
+        android:text="Descrição"
+        android:textColor="#424242"
+        android:textSize="14sp" />
+</RelativeLayout>
